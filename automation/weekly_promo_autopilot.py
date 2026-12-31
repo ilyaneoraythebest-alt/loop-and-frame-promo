@@ -8,7 +8,9 @@ The calendar is a queue: every run day (Sunday, Tuesday, Thursday) takes the nex
     python3 automation/weekly_promo_autopilot.py --post 7     # a chosen post
     python3 automation/weekly_promo_autopilot.py --plan       # the full plan with dates
 
-Environment: PROMO_WEBHOOK_URL (secret; without it nothing is sent), PROMO_START_DATE (YYYY-MM-DD).
+Environment: PROMO_WEBHOOK_URL (secret; without it nothing is sent), PROMO_START_DATE (YYYY-MM-DD),
+PROMO_ASSET_BASE (where pins/ and reels/ are served; the default is the published site, because
+GitHub's raw address sends videos without a video type and some services refuse them).
 """
 import argparse
 import csv
@@ -19,7 +21,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW = os.environ.get("PROMO_ASSET_BASE", "https://raw.githubusercontent.com/ilyaneoraythebest-alt/loop-and-frame-promo/main/marketing")
+BASE = (os.environ.get("PROMO_ASSET_BASE") or "https://ilyaneoraythebest-alt.github.io/loop-and-frame-promo/promo").rstrip("/")
 RUN_DAYS = {6, 1, 3}  # Sunday, Tuesday, Thursday
 DAYS_OFF = {"2027-04-22", "2027-04-27", "2027-06-10", "2027-10-03", "2027-10-10",
             "2028-04-11", "2028-04-16", "2028-05-30", "2028-09-21", "2028-10-05", "2028-10-12"}
@@ -44,7 +46,7 @@ def plan(start, n):
 
 
 def payload(p):
-    url = f"{RAW}/{p['asset_file']}"
+    url = f"{BASE}/{p['asset_file']}"
     return {"brand": "Loop & Frame", "post": int(p["day"]), "platform": p["platform"], "language": p["language"], "kit": p["kit"],
             "hook": p["hook"], "caption": p["caption"], "hashtags": p["hashtags"], "utm_url": p["utm_url"],
             "asset_url": url, "asset_type": "video" if url.endswith(".mp4") else "image",

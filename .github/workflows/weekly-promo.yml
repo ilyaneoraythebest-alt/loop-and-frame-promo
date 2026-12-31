@@ -25,6 +25,7 @@ jobs:
         env:
           PROMO_WEBHOOK_URL: ${{ secrets.PROMO_WEBHOOK_URL }}
           PROMO_START_DATE: ${{ vars.PROMO_START_DATE }}
+          PROMO_ASSET_BASE: ${{ vars.PROMO_ASSET_BASE }}
           POST: ${{ github.event.inputs.post_number }}
         run: |
           if [ -n "$POST" ]; then python3 automation/weekly_promo_autopilot.py --post "$POST"

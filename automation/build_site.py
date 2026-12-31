@@ -43,13 +43,13 @@ T = {
         c_h="The same room, with a live frame", c_p="The frame and the alerts have transparent backgrounds, so they sit on top of your own camera. The strip at the top is for your name.",
         c_l=["Opening, break and ending screens that loop smoothly", "A live frame that moves, as WebM and PNG", "New follower, thank you and great job alerts, with a short sound for each", "Two background music loops, made for the waiting and break screens", "Name Maker: type your name and download it as a transparent picture"],
         before="Camera only", after="With a kit", cat_h="Choose your world", cat_p="Every picture here is a real screen from the kit. Open a kit to see all its screens.", all="All", view="See the kit", buy="Buy on Payhip",
-        f_h="Try it first, free", f_p="The free starter kit has a moving opening screen in English and Hebrew, a live frame, a new follower alert and 3 stickers. You may use it on your own streams, also if they are monetised.",
+        f_h="Try it first, free", f_p="The free starter kit has a moving opening screen in English and Hebrew, a live frame, a new follower alert (without sound) and 3 stickers. You may use it on your own streams, also if they are monetized.",
         f_b="Download the free kit", store="Visit the store", st_h="Three steps to your first live", st_p="A setup guide in English and Hebrew is inside every paid kit.",
         steps=[("Download", "Get the kit from Payhip and open the files on your computer."), ("Add the screens", "In OBS Studio add a Media Source, choose the opening screen and turn Loop on."), ("Add the frame and alerts", "Put the live frame above your camera and connect the alerts in the alert tool you use.")],
         q=[("Are English and Hebrew both included?", "Yes. The opening, break and ending screens and the alerts come in both languages. There is also a blank version for your own text."),
            ("Which programs does it work with?", "Any streaming software that accepts MP4, WebM or PNG files, such as OBS Studio, Streamlabs Desktop and TikTok LIVE Studio. We tested every file in OBS Studio."),
            ("Can I use it from a phone?", "You need a streaming app that places images and videos over the camera. The TikTok app on its own has no overlay layer."),
-           ("Do I pay every month?", "No. You pay once for each kit. The licence covers one streamer or channel, also for monetised streams."),
+           ("Do I pay every month?", "No. You pay once for each kit. The license covers one streamer or channel, also for monetized streams."),
            ("How were the kits made?", "The pictures, characters and music were made with AI tools from our own creative direction, then selected, adjusted and tested by us.")],
         foot="Animated kits for vertical live streams. Digital downloads through Payhip.", yt="YouTube channel", back="All kits", what="What is in the kit",
         inc=["3 moving screens in English and Hebrew: Starting Soon, Be Right Back, Ending (MP4, 1080×1920, 10 seconds)", "A blank moving screen for your own text", "A moving live frame with a transparent background (WebM and PNG)", "3 moving alerts in English, Hebrew and blank (WebM and PNG)", "3 short alert sounds (WAV and MP3)", "2 background music loops (MP3)", "Name Maker and still pictures of every screen", "Setup guide in English and Hebrew (PDF)"],
@@ -61,13 +61,13 @@ T = {
         desc="45 ערכות עיצוב זזות ללייב אנכי (1080×1920) בעברית ובאנגלית: מסכי פתיחה, הפסקה וסיום, מסגרת לשידור, 3 התראות עם צליל ומוזיקת רקע. יש ערכה חינם.",
         eye="לשידורי לייב אנכיים, 1080×1920", h1="מסכים זזים ללייב שלך, בעברית",
         lead="מסכי פתיחה, הפסקה וסיום, מסגרת שקופה לשידור, 3 התראות עם צליל ומוזיקת רקע. 39 עולמות ו־6 דמויות, כל אחת בעברית ובאנגלית.",
-        browse="לכל 45 הערכות", s1=("החל מ־9.90$", "תשלום אחד לכל ערכה"), s2=("עברית ואנגלית", "שתי השפות בכל ערכה"), s3=("נבדק ב־OBS Studio", "כל קובץ נטען ונוגן"),
+        browse="לכל 45 הערכות", s1=("החל מ־<bdi>$9.90</bdi>", "תשלום אחד לכל ערכה"), s2=("עברית ואנגלית", "שתי השפות בכל ערכה"), s3=("נבדק ב־OBS Studio", "כל קובץ נטען ונוגן"),
         sim_open="מסך פתיחה", sim_air="בשידור", sim_alert="הצגת התראה", sim_next="הערכה הבאה", sim_note="קבצים אמיתיים מהערכה",
         works="מתאים לתוכנות שמקבלות MP4, WebM או PNG, כמו", apps=["OBS Studio", "Streamlabs Desktop", "TikTok LIVE Studio"],
         c_h="אותו חדר, עם מסגרת לשידור", c_p="המסגרת וההתראות באות עם רקע שקוף, ולכן הן מונחות מעל המצלמה שלך. הפס העליון מיועד לשם שלך.",
         c_l=["מסכי פתיחה, הפסקה וסיום שחוזרים בצורה חלקה", "מסגרת זזה לשידור, בקובצי WebM ו־PNG", "התראות עוקב חדש, תודה וכל הכבוד, עם צליל קצר לכל אחת", "שני לחני רקע למסך ההמתנה ולהפסקה", "מחולל שמות: מקלידים שם ומורידים אותו כתמונה שקופה"],
         before="מצלמה בלבד", after="עם ערכה", cat_h="בחירת עולם", cat_p="כל תמונה כאן היא מסך אמיתי מהערכה. פותחים ערכה כדי לראות את כל המסכים שלה.", all="הכול", view="לערכה", buy="לקנייה ב־Payhip",
-        f_h="קודם מנסים, בחינם", f_p="בערכה החינמית יש מסך פתיחה זז בעברית ובאנגלית, מסגרת לשידור, התראת עוקב חדש ו־3 מדבקות. מותר להשתמש בה בשידורים שלך, גם אם הם מכניסים כסף.",
+        f_h="קודם מנסים, בחינם", f_p="בערכה החינמית יש מסך פתיחה זז בעברית ובאנגלית, מסגרת לשידור, התראת עוקב חדש (בלי צליל) ו־3 מדבקות. מותר להשתמש בה בשידורים שלך, גם אם הם מכניסים כסף.",
         f_b="להורדת הערכה החינמית", store="לחנות", st_h="שלושה צעדים ללייב הראשון", st_p="בכל ערכה בתשלום יש מדריך התקנה בעברית ובאנגלית.",
         steps=[("מורידים", "מורידים את הערכה מ־Payhip ופותחים את הקבצים במחשב."), ("מוסיפים את המסכים", "ב־OBS Studio מוסיפים Media Source, בוחרים את מסך הפתיחה ומפעילים Loop."), ("מוסיפים מסגרת והתראות", "מניחים את המסגרת מעל המצלמה ומחברים את ההתראות בכלי ההתראות שלך.")],
         q=[("יש גם עברית וגם אנגלית?", "כן. מסכי הפתיחה, ההפסקה והסיום וגם ההתראות באים בשתי השפות. יש גם גרסה ריקה לטקסט שלך."),
@@ -119,11 +119,11 @@ def head(L, r, title, desc, kid, image, ld):
 <main>"""
 
 
-def foot(L, r, script=""):
+def foot(L, r, script="", kid=None):
     t = T[L]
     return f"""</main>
 <footer class="site-footer"><div class="container footer-inner"><div><strong>Loop &amp; Frame</strong><br><span>{t['foot']}</span></div>
-<div class="footer-links"><a href="{pay(STORE, 'footer_store')}">{t['store']}</a><a href="{pay(FREE, 'footer_free')}">{t['free']}</a><a href="{YT}">{t['yt']}</a><a hreflang="{t['other']}" href="{r}{path(t['other'])}">{t['other_label']}</a></div></div></footer>
+<div class="footer-links"><a href="{pay(STORE, 'footer_store')}">{t['store']}</a><a href="{pay(FREE, 'footer_free')}">{t['free']}</a><a href="{YT}">{t['yt']}</a><a hreflang="{t['other']}" href="{r}{path(t['other'], kid)}">{t['other_label']}</a></div></div></footer>
 {script}</body></html>
 """
 
@@ -174,9 +174,11 @@ def kit_page(L, k):
     t, r, n = T[L], "../../" if L == "en" else "../../../", nm(k, L)
     line = k["en"] if L == "en" else k["he"]
     desc = f"{line} " + ("Moving screens in English and Hebrew, a live frame, 3 alerts and music. $" + k["price"] + "." if L == "en" else f"מסכים זזים בעברית ובאנגלית, מסגרת לשידור, 3 התראות ומוזיקה. ${k['price']}.")
+    if len(desc) > 158:
+        desc = f"{line} " + (f"Moving screens, live frame, alerts and music. ${k['price']}." if L == "en" else f"מסכים זזים, מסגרת, התראות ומוזיקה. ${k['price']}.")
     buy = pay("b/" + k["code"], "kit_" + k["id"])
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Product", "name": f"{k['name']} Animated Stream Overlay Kit", "description": line, "image": [f"{URL}/media/p/{k['id']}-og.jpg"], "brand": {"@type": "Brand", "name": "Loop & Frame"},
+        {"@type": "Product", "name": f"{k['name']} Animated Stream Overlay Kit" if L == "en" else f"{k['name_he']} ({k['name']}): ערכת עיצוב זזה ללייב אנכי", "description": line, "image": [f"{URL}/media/p/{k['id']}-og.jpg"], "brand": {"@type": "Brand", "name": "Loop & Frame"},
          "offers": {"@type": "Offer", "price": k["price"], "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": f"https://payhip.com/b/{k['code']}"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Loop & Frame", "item": f"{URL}/{path(L)}"}, {"@type": "ListItem", "position": 2, "name": n, "item": f"{URL}/{path(L, k['id'])}"}]}]}
     inc = (t["incc"] if k["category"] == "characters" else []) + t["inc"]
@@ -189,7 +191,7 @@ def kit_page(L, k):
 <div><a class="back" href="{r}{path(L)}#catalog">{t['back']}</a><h1>{e(n)}</h1>{sub}<p class="hero-lead">{e(line)}</p><p class="price">${k['price']}</p><div class="hero-ctas"><a class="btn btn-primary" href="{buy}">{t['buy']}</a><a class="btn btn-secondary" href="{pay(FREE, 'kit_free')}">{t['f_b']}</a></div>
 <h2 class="small">{t['what']}</h2><ul class="feature-points">{''.join(f'<li><span class="check-dot" aria-hidden="true">✓</span><span>{x}</span></li>' for x in inc)}</ul></div></div></section>
 <section class="section section-alt"><div class="container wide-shots"><img src="{r}media/p/{k['id']}-screens.webp" alt="{e(t['screens_alt'].format(n=n))}" loading="lazy" width="1200" height="900"><img src="{r}media/p/{k['id']}-alerts.webp" alt="{e(t['alerts_alt'].format(n=n))}" loading="lazy" width="1200" height="900"></div></section>
-<section class="section"><div class="container"><div class="section-header"><h2>{t['more']}</h2></div><div class="catalog-grid">{''.join(card(L, r, x) for x in more)}</div></div></section>""" + foot(L, r, f'<script src="{r}site.js" defer></script>\n')
+<section class="section"><div class="container"><div class="section-header"><h2>{t['more']}</h2></div><div class="catalog-grid">{''.join(card(L, r, x) for x in more)}</div></div></section>""" + foot(L, r, f'<script src="{r}site.js" defer></script>\n', k["id"])
 
 
 def main():
@@ -200,7 +202,7 @@ def main():
             f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(home(L) if kid is None else kit_page(L, CODE[kid]), encoding="utf-8")
             pages.append((L, kid))
-    alt = lambda kid: "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{URL}/{path(l, kid)}"/>' for l in ("en", "he"))
+    alt = lambda kid: "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{URL}/{path(l, kid)}"/>' for l in ("en", "he")) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{URL}/{path("en", kid)}"/>'
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(f"<url><loc>{URL}/{path(L, kid)}</loc><lastmod>{date.today()}</lastmod>{alt(kid)}</url>" for L, kid in pages) + "\n</urlset>\n", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n", encoding="utf-8")
     print(len(pages), "pages for", URL)

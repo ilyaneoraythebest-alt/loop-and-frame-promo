@@ -6,7 +6,7 @@
 
 > שלום לכולם, הכנו ערכת עיצוב חינמית ללייב אנכי (1080×1920), עם מסך פתיחה בעברית ובאנגלית.
 >
-> יש בה מסך פתיחה זז, מסגרת שקופה לשידור, התראת עוקב חדש ו־3 מדבקות. מותר להשתמש בה גם בשידורים שמכניסים כסף.
+> יש בה מסך פתיחה זז, מסגרת שקופה לשידור, התראת עוקב חדש (בלי צליל) ו־3 מדבקות. מותר להשתמש בה גם בשידורים שמכניסים כסף.
 >
 > להורדה: https://payhip.com/b/6PhNH?utm_source=community_il&utm_medium=post&utm_campaign=free_kit
 >
@@ -18,13 +18,13 @@
 
 **Title:** `Free vertical overlay kit (1080×1920) for OBS, feedback welcome`
 
-> We made a free starter kit for vertical live streams: a moving Starting Soon screen in English and Hebrew, a transparent live frame, a new follower alert (WebM and PNG) and 3 stickers.
+> We made a free starter kit for vertical live streams: a moving Starting Soon screen in English and Hebrew, a transparent live frame, a new follower alert without sound (WebM and PNG) and 3 stickers.
 >
 > It works in software that accepts MP4, WebM or PNG. We tested it in OBS Studio.
 >
 > https://payhip.com/b/6PhNH?utm_source=reddit&utm_medium=post&utm_campaign=free_kit
 >
-> We also sell full kits, but this one is free and you can use it on monetised streams. The pictures were made with AI tools and then adjusted by us. Which theme would you like to see next?
+> We also sell full kits, but this one is free and you can use it on monetized streams. The pictures were made with AI tools and then adjusted by us. Which theme would you like to see next?
 
 ## 3. בעלי עסקים שמוכרים בלייב
 
