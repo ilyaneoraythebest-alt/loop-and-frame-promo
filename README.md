@@ -1,18 +1,34 @@
-# Loop & Frame — Growth, SEO & Automation Kit
+# Loop & Frame: האתר והקידום
 
-חבילת קידום מלאה עבור חנות Payhip של **Loop & Frame** (`https://payhip.com/LoopFrame`).
+חבילת הקידום של [Loop & Frame](https://payhip.com/LoopFrame): 39 עולמות, 6 דמויות וערכה חינמית.
 
-## מבנה התיקיות
+> **המאגר ציבורי.** לא מעלים לכאן קובצי ערכות (ZIP, WebM, מסכים מלאים), כי כל אחד יוכל להוריד מוצר בתשלום. התמונות והסרטונים כאן הם תצוגה מקדימה בלבד.
 
-- `site/` — אתר תדמית ו-SEO עצמאי ומהיר (עברית + אנגלית, RTL/LTR, JSON-LD, `sitemap.xml`, `robots.txt`, סימולטור לייב אנכי אינטראקטיבי וקטלוג עם קישורי UTM ל-Payhip).
-  - `site/index.html` — גרסה ראשית באנגלית עם מעבר מיידי לעברית.
-  - `site/he/index.html` — עמוד SEO ייעודי בעברית לביטויי חיפוש בישראל.
-- `marketing/` — חומרי שיווק מוכנים להפעלה מיידית:
-  - `marketing/payhip_5min_fix_pack.md` — רשימת תיקונים קצרה להעתק-הדבק ב-Payhip (הסרת `noindex`, תיאור SEO, `alt` לכל התמונות, תאימות ורשימת תפוצה).
-  - `marketing/social_calendar_30days.csv` — 30 ימי פרסום מוכנים ל-Bulk Upload (Pinterest, TikTok, Instagram, YouTube Shorts) עם UTM.
-  - `marketing/community_posts_en_he.md` — פוסטים לא-ספאמיים לקהילות (עברית + אנגלית) והודעות פנייה לסטרימרים.
-  - `marketing/assets/` — 4 גרפיקות סטודיו שנוצרו עם Nano Banana 3.
-- `automation/` — כלי אוטומציה:
-  - `automation/make_promo_reels.py` — מחולל סרטוני 9:16 (`ffmpeg`) מוכן ל-TikTok / Reels / Shorts (עובד מיידית עם `--demo` או אוטומטית על קבצי הערכות שלך ב-`automation/input_kits/`).
-  - `automation/weekly_promo_autopilot.py` — סקריפט תזמון ששולח אוטומטית את הפוסט היומי/שבועי ל-Webhook (Make / Zapier / n8n / Buffer / Telegram).
-- `.github/workflows/weekly-promo.yml` — משימת GitHub Actions שרצה אוטומטית 3 פעמים בשבוע.
+| תיקייה | מה יש בה |
+|---|---|
+| `data/kits.json` | מקור אחד לכל 45 הערכות: שם, מחיר, קישור ותיאור בעברית ובאנגלית |
+| `site/` | אתר בעברית ובאנגלית, 92 עמודים: דף בית ועמוד לכל ערכה בכל שפה |
+| `marketing/reels/` | סרטוני 9:16 מהקבצים האמיתיים של הערכות |
+| `marketing/pins/` | תמונות 2:3 ל־Pinterest |
+| `marketing/social_calendar_30days.csv` | 30 פוסטים לפי הסדר |
+| `marketing/payhip_5min_fix_pack.md` | noindex, כותרות, וטקסט alt לכל המוצרים |
+| `marketing/community_posts_en_he.md` | פוסטים לקהילות |
+| `automation/` | בניית האתר ושליחת הפוסטים |
+
+## פרסום האתר ב־GitHub Pages
+
+1. Settings, ואז Pages, ותחת Source לבחור **GitHub Actions**.
+2. Actions, ואז **Publish the site**, ואז Run workflow.
+
+הכתובת נכנסת לבד לכל העמודים, ל־sitemap ול־robots. אחרי הפרסום מוסיפים את האתר ב־Google Search Console ושולחים את `sitemap.xml`.
+
+## עדכון ערכה
+
+משנים את `data/kits.json`, ואז: `python3 automation/build_site.py`
+
+## פוסטים אוטומטיים
+
+כל עוד לא הוגדר סוד בשם `PROMO_WEBHOOK_URL`, שום דבר לא נשלח. אחרי שמגדירים אותו (Settings, Secrets and variables, Actions), נשלח פוסט אחד בכל יום ראשון, שלישי וחמישי, לפי הסדר, לא בחג ולא בערב חג.
+
+- משתנה `PROMO_START_DATE`: תאריך ההתחלה. ברירת המחדל היא 2027-01-03.
+- `python3 automation/weekly_promo_autopilot.py --plan` מציג את כל התאריכים.

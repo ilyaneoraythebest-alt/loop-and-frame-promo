@@ -1,34 +1,31 @@
-name: Loop & Frame Promo Autopilot
+name: Loop & Frame promo
 
 on:
   schedule:
-    # Runs every Sunday, Tuesday, and Thursday at 15:00 UTC (17:00/18:00 Israel time)
-    - cron: "0 15 * * 0,2,4"
+    - cron: "0 15 * * 0,2,4" # Sunday, Tuesday, Thursday, 17:00 in Israel (18:00 in summer)
   workflow_dispatch:
     inputs:
-      day_number:
-        description: "Optional calendar day (1-30) to dispatch manually"
+      post_number:
+        description: "Post number, 1 to 30 (empty: today's post)"
         required: false
         default: ""
 
+permissions:
+  contents: read
+
 jobs:
-  dispatch-promo:
+  send:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Run Loop & Frame Promo Autopilot
+      - name: Send the next post
         env:
           PROMO_WEBHOOK_URL: ${{ secrets.PROMO_WEBHOOK_URL }}
+          PROMO_START_DATE: ${{ vars.PROMO_START_DATE }}
+          POST: ${{ github.event.inputs.post_number }}
         run: |
-          if [ -n "${{ github.event.inputs.day_number }}" ]; then
-            python3 automation/weekly_promo_autopilot.py "${{ github.event.inputs.day_number }}"
-          else
-            python3 automation/weekly_promo_autopilot.py
-          fi
+          if [ -n "$POST" ]; then python3 automation/weekly_promo_autopilot.py --post "$POST"
+          else python3 automation/weekly_promo_autopilot.py; fi

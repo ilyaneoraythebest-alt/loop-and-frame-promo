@@ -1,0 +1,452 @@
+[
+ {
+  "id": "neon-skyline",
+  "name": "Neon Skyline",
+  "name_he": "קו הרקיע",
+  "category": "games",
+  "price": "9.90",
+  "code": "2biGp",
+  "en": "A neon terrace above a glowing city, made for gaming nights.",
+  "he": "מרפסת ניאון מעל עיר זוהרת, לערבי גיימינג."
+ },
+ {
+  "id": "grand-arena",
+  "name": "Grand Arena",
+  "name_he": "הזירה הגדולה",
+  "category": "games",
+  "price": "9.90",
+  "code": "XoZeH",
+  "en": "Blue against orange under the big lights, made for game challenges.",
+  "he": "כחול מול כתום תחת אורות גדולים, לאתגרי משחק."
+ },
+ {
+  "id": "night-garage",
+  "name": "Night Garage",
+  "name_he": "מוסך הלילה",
+  "category": "games",
+  "price": "9.90",
+  "code": "vfRrq",
+  "en": "A red race car under white light, made for racing and speed games.",
+  "he": "מכונית מרוץ אדומה באור לבן, למשחקי מהירות ומרוצים."
+ },
+ {
+  "id": "lava-peak",
+  "name": "Lava Peak",
+  "name_he": "הר הגעש",
+  "category": "games",
+  "price": "9.90",
+  "code": "a8Okc",
+  "en": "Glowing rivers under an evening sky, made for big adventure games.",
+  "he": "נהרות לוהטים תחת שמי ערב, למשחקי הרפתקה גדולים."
+ },
+ {
+  "id": "retro-arcade",
+  "name": "Retro Arcade",
+  "name_he": "חדר הרטרו",
+  "category": "games",
+  "price": "9.90",
+  "code": "9Qfan",
+  "en": "Neon lights and classic game cabinets, made for retro nights.",
+  "he": "אורות ניאון ומכונות משחק קלאסיות, לערבי רטרו."
+ },
+ {
+  "id": "crystal-cave",
+  "name": "Crystal Cave",
+  "name_he": "מערת הקריסטלים",
+  "category": "games",
+  "price": "9.90",
+  "code": "qCNWy",
+  "en": "Glowing crystals over a silent lake, made for quests and mining games.",
+  "he": "קריסטלים זוהרים מעל אגם שקט, למשחקי מסע וכרייה."
+ },
+ {
+  "id": "treasure-island",
+  "name": "Treasure Island",
+  "name_he": "אי האוצר",
+  "category": "games",
+  "price": "9.90",
+  "code": "V6Onk",
+  "en": "Turquoise water and a chest full of gold, made for adventure games.",
+  "he": "מים בצבע טורקיז ותיבה מלאה זהב, למשחקי הרפתקה."
+ },
+ {
+  "id": "space-station",
+  "name": "Space Station",
+  "name_he": "תחנת החלל",
+  "category": "games",
+  "price": "9.90",
+  "code": "pNvhd",
+  "en": "A round window over a glowing planet, made for space games and science lives.",
+  "he": "חלון עגול מול כוכב לכת זוהר, למשחקי חלל ולשידורי מדע."
+ },
+ {
+  "id": "sky-islands",
+  "name": "Sky Islands",
+  "name_he": "איי השמיים",
+  "category": "games",
+  "price": "9.90",
+  "code": "ghuoK",
+  "en": "Green islands and waterfalls above the clouds, made for building and adventure games.",
+  "he": "איים ירוקים ומפלים מעל העננים, למשחקי בנייה והרפתקה."
+ },
+ {
+  "id": "castle-gate",
+  "name": "Castle Gate",
+  "name_he": "שער הטירה",
+  "category": "games",
+  "price": "9.90",
+  "code": "IfDLx",
+  "en": "High towers and burning torches, made for kingdom and strategy games.",
+  "he": "מגדלים גבוהים ולפידים בוערים, למשחקי ממלכות ואסטרטגיה."
+ },
+ {
+  "id": "morning-meadow",
+  "name": "Morning Meadow",
+  "name_he": "בוקר באחו",
+  "category": "kids",
+  "price": "9.90",
+  "code": "hPTN9",
+  "en": "Sunshine over green hills, made for family channels and story time.",
+  "he": "שמש מעל גבעות ירוקות, לערוצי משפחה ולשעת סיפור."
+ },
+ {
+  "id": "candy-land",
+  "name": "Candy Land",
+  "name_he": "ארץ הממתקים",
+  "category": "kids",
+  "price": "9.90",
+  "code": "sItVm",
+  "en": "A chocolate river and candy hills, made for happy kids and family lives.",
+  "he": "נהר שוקולד וגבעות של ממתקים, לילדים ולמשפחה."
+ },
+ {
+  "id": "coral-treasure",
+  "name": "Coral Treasure",
+  "name_he": "אוצר האלמוגים",
+  "category": "kids",
+  "price": "9.90",
+  "code": "jEVFI",
+  "en": "Sun rays, corals and a chest of pearls, made for kids and sea stories.",
+  "he": "קרני שמש, אלמוגים ותיבת פנינים, לילדים ולסיפורי ים."
+ },
+ {
+  "id": "pastel-clouds",
+  "name": "Pastel Clouds",
+  "name_he": "ענני פסטל",
+  "category": "kids",
+  "price": "9.90",
+  "code": "c1y8n",
+  "en": "Soft clouds, pearls and golden stars, made for gentle creative streams.",
+  "he": "עננים רכים, פנינים וכוכבי זהב, לשידורי יצירה עדינים."
+ },
+ {
+  "id": "ice-valley",
+  "name": "Ice Valley",
+  "name_he": "עמק הקרח",
+  "category": "kids",
+  "price": "9.90",
+  "code": "TzrRp",
+  "en": "Shining ice towers and warm lanterns, made for magical winter lives.",
+  "he": "מגדלי קרח נוצצים ופנסים חמים, לשידורי חורף."
+ },
+ {
+  "id": "paper-world",
+  "name": "Paper World",
+  "name_he": "עולם הנייר",
+  "category": "kids",
+  "price": "9.90",
+  "code": "X4J7I",
+  "en": "Hills, clouds and rivers cut from paper, made for kids and craft adventures.",
+  "he": "גבעות, עננים ונהרות גזורים מנייר, לילדים וליצירה."
+ },
+ {
+  "id": "treehouse-village",
+  "name": "Treehouse Village",
+  "name_he": "כפר על העצים",
+  "category": "kids",
+  "price": "9.90",
+  "code": "y40BK",
+  "en": "Wooden houses high in old trees, made for cozy building and adventure lives.",
+  "he": "בתי עץ גבוה בין עצים עתיקים, למשחקי בנייה והרפתקה."
+ },
+ {
+  "id": "sunny-farm",
+  "name": "Sunny Farm",
+  "name_he": "חווה שטופת שמש",
+  "category": "kids",
+  "price": "9.90",
+  "code": "TCR45",
+  "en": "A red barn, neat fields and baskets of vegetables, made for farm and family games.",
+  "he": "אסם אדום, שדות מסודרים וסלי ירקות, למשחקי חווה ומשפחה."
+ },
+ {
+  "id": "toy-room",
+  "name": "Toy Room",
+  "name_he": "חדר הצעצועים",
+  "category": "kids",
+  "price": "9.90",
+  "code": "IjNha",
+  "en": "Wooden blocks, a little train and balloons, made for kids and family lives.",
+  "he": "קוביות עץ, רכבת קטנה ובלונים, לילדים ולמשפחה."
+ },
+ {
+  "id": "evening-library",
+  "name": "Evening Library",
+  "name_he": "בית המדרש בערב",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "P9gab",
+  "en": "Old books and one warm lamp, made for lessons and lectures.",
+  "he": "ספרים ישנים ומנורה אחת חמה, לשיעורים ולהרצאות."
+ },
+ {
+  "id": "golden-desk",
+  "name": "Golden Desk",
+  "name_he": "שולחן זהב",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "SM230",
+  "en": "A desk in golden light, made for lessons and study sessions.",
+  "he": "שולחן באור זהוב, לשיעורים וללימוד."
+ },
+ {
+  "id": "evening-glow",
+  "name": "Evening Glow",
+  "name_he": "אור ערב",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "iE1wl",
+  "en": "Warm lights and a quiet dusk window, made for real conversations.",
+  "he": "אורות חמים וחלון של בין הערביים, לשיחות אמיתיות."
+ },
+ {
+  "id": "golden-hall",
+  "name": "Golden Hall",
+  "name_he": "אולם הזהב",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "S6Qtf",
+  "en": "White flowers and a thousand small lights, made for celebrations.",
+  "he": "פרחים לבנים ואלף אורות קטנים, לשמחות ולאירועים."
+ },
+ {
+  "id": "misty-forest",
+  "name": "Misty Forest",
+  "name_he": "יער בערפל",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "Grw4x",
+  "en": "Golden rays through morning mist, made for slow and quiet lives.",
+  "he": "קרני זהב בערפל הבוקר, לשידורים שקטים ואיטיים."
+ },
+ {
+  "id": "northern-lake",
+  "name": "Northern Lake",
+  "name_he": "אגם צפוני",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "DnVYd",
+  "en": "Northern lights over a still lake, made for calm late night lives.",
+  "he": "אורות הצפון מעל אגם דומם, לשידורי לילה רגועים."
+ },
+ {
+  "id": "snow-cabin",
+  "name": "Snow Cabin",
+  "name_he": "בקתה בשלג",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "HFpxZ",
+  "en": "A fireplace, blankets and falling snow, made for long winter talks.",
+  "he": "אח בוערת, שמיכות ושלג יורד, לשיחות חורף ארוכות."
+ },
+ {
+  "id": "desert-night",
+  "name": "Desert Night",
+  "name_he": "לילה במדבר",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "JUFf3",
+  "en": "A small fire under a sky full of stars, made for stories and quiet talks.",
+  "he": "מדורה קטנה תחת שמיים מלאי כוכבים, לסיפורים ולשיחות שקטות."
+ },
+ {
+  "id": "glass-greenhouse",
+  "name": "Glass Greenhouse",
+  "name_he": "החממה",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "4jVJW",
+  "en": "Green plants under a glass roof, made for garden and plant lives.",
+  "he": "צמחים ירוקים תחת גג זכוכית, לשידורי גינה וצמחים."
+ },
+ {
+  "id": "rainy-cafe",
+  "name": "Rainy Cafe",
+  "name_he": "בית קפה בגשם",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "j4GYn",
+  "en": "Warm lamps and rain on the window, made for long and cozy talks.",
+  "he": "מנורות חמות וגשם על החלון, לשיחות ארוכות ונעימות."
+ },
+ {
+  "id": "night-train",
+  "name": "Night Train",
+  "name_he": "רכבת לילה",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "jTrc2",
+  "en": "A wooden cabin and mountains passing in moonlight, made for study and travel stories.",
+  "he": "תא מעץ והרים שחולפים באור הירח, ללימוד ולסיפורי דרך."
+ },
+ {
+  "id": "quiet-harbor",
+  "name": "Quiet Harbor",
+  "name_he": "נמל שקט",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "2nOez",
+  "en": "Small boats and lanterns at sunset, made for fishing games and calm evenings.",
+  "he": "סירות קטנות ופנסים בשקיעה, למשחקי דיג ולערבים רגועים."
+ },
+ {
+  "id": "blossom-garden",
+  "name": "Blossom Garden",
+  "name_he": "גן הפריחה",
+  "category": "cozy",
+  "price": "9.90",
+  "code": "hyEe2",
+  "en": "Pink trees over a quiet pond, made for gentle creative streams.",
+  "he": "עצים ורודים מעל בריכה שקטה, לשידורי יצירה עדינים."
+ },
+ {
+  "id": "art-studio",
+  "name": "Art Studio",
+  "name_he": "סטודיו לציור",
+  "category": "shops",
+  "price": "9.90",
+  "code": "1iYj0",
+  "en": "Daylight, plants and fresh paint, made for drawing and craft lives.",
+  "he": "אור יום, צמחים וצבע טרי, לשידורי ציור ויצירה."
+ },
+ {
+  "id": "warm-boutique",
+  "name": "Warm Boutique",
+  "name_he": "בוטיק חם",
+  "category": "shops",
+  "price": "9.90",
+  "code": "5M9m7",
+  "en": "Wood, paper bags and soft lamps, made for shops that sell live.",
+  "he": "עץ, שקיות נייר ומנורות רכות, לחנויות שמוכרות בלייב."
+ },
+ {
+  "id": "calm-studio",
+  "name": "Calm Studio",
+  "name_he": "סטודיו שקט",
+  "category": "shops",
+  "price": "9.90",
+  "code": "cNT8C",
+  "en": "Stone, linen and morning sun, made for coaches and calm talks.",
+  "he": "אבן, פשתן ושמש של בוקר, למאמנים ולשיחות רגועות."
+ },
+ {
+  "id": "morning-bakery",
+  "name": "Morning Bakery",
+  "name_he": "מאפיית הבוקר",
+  "category": "shops",
+  "price": "9.90",
+  "code": "qIfs1",
+  "en": "Fresh bread and morning light, made for baking and cooking lives.",
+  "he": "לחם טרי ואור בוקר, לשידורי אפייה ובישול."
+ },
+ {
+  "id": "jewel-showroom",
+  "name": "Jewel Showroom",
+  "name_he": "חנות התכשיטים",
+  "category": "shops",
+  "price": "9.90",
+  "code": "6Is7o",
+  "en": "Gold, pearls and deep green walls, made for jewelry shops that sell live.",
+  "he": "זהב, פנינים וקירות ירוקים עמוקים, לחנויות תכשיטים."
+ },
+ {
+  "id": "flower-shop",
+  "name": "Flower Shop",
+  "name_he": "חנות הפרחים",
+  "category": "shops",
+  "price": "9.90",
+  "code": "d6PeA",
+  "en": "Fresh bouquets and morning light, made for shops, gifts and craft lives.",
+  "he": "זרים טריים ואור בוקר, לחנויות, למתנות וליצירה."
+ },
+ {
+  "id": "inventor-workshop",
+  "name": "Inventor Workshop",
+  "name_he": "סדנת הממציא",
+  "category": "shops",
+  "price": "9.90",
+  "code": "inZrx",
+  "en": "Brass wheels, plans and glowing glass tubes, made for makers, coding and building lives.",
+  "he": "גלגלי פליז, שרטוטים ומנורות זכוכית, לבנייה ולקוד."
+ },
+ {
+  "id": "sky-pilot-fox",
+  "name": "Sky Pilot Fox",
+  "name_he": "השועל הטייס",
+  "category": "characters",
+  "price": "12.90",
+  "code": "Ag8Bz",
+  "en": "An orange fox in flying goggles, high above the clouds.",
+  "he": "שועל כתום עם משקפי טיסה, גבוה מעל העננים."
+ },
+ {
+  "id": "dreamy-cat",
+  "name": "Dreamy Cat",
+  "name_he": "החתולה החולמת",
+  "category": "characters",
+  "price": "12.90",
+  "code": "25Bl0",
+  "en": "A sleepy lilac cat on a soft moonlit night.",
+  "he": "חתולה סגולה ומנומנמת בלילה של אור ירח."
+ },
+ {
+  "id": "space-pal",
+  "name": "Space Pal",
+  "name_he": "החבר מהחלל",
+  "category": "characters",
+  "price": "12.90",
+  "code": "mvC0c",
+  "en": "A friendly little visitor from a faraway planet.",
+  "he": "אורח קטן וידידותי מכוכב רחוק."
+ },
+ {
+  "id": "robo-buddy",
+  "name": "Robo Buddy",
+  "name_he": "הרובוט החבר",
+  "category": "characters",
+  "price": "12.90",
+  "code": "xikDj",
+  "en": "A white and blue robot with a big smile and pink headphones.",
+  "he": "רובוט לבן וכחול עם חיוך גדול ואוזניות ורודות."
+ },
+ {
+  "id": "study-owl",
+  "name": "Study Owl",
+  "name_he": "הינשוף הלומד",
+  "category": "characters",
+  "price": "12.90",
+  "code": "KzfH7",
+  "en": "A clever owl in yellow glasses, made for lessons and study streams.",
+  "he": "ינשוף חכם במשקפיים צהובים, לשיעורים וללימוד."
+ },
+ {
+  "id": "little-dragon",
+  "name": "Little Dragon",
+  "name_he": "הדרקון הקטן",
+  "category": "characters",
+  "price": "12.90",
+  "code": "82s0R",
+  "en": "A cheerful coral dragon guarding a castle full of treasure.",
+  "he": "דרקון אדום ושמח ששומר על טירה מלאה אוצר."
+ }
+]

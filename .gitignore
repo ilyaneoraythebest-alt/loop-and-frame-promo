@@ -1,0 +1,6 @@
+# Paid kit files must never be uploaded: this repository is public
+automation/input_kits/
+*.zip
+*.webm
+__pycache__/
+.env

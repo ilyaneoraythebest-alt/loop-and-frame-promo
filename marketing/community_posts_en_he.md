@@ -1,69 +1,43 @@
-# פוסטים מוכנים לקהילות (ערך אמיתי סביב ה-Free Kit — בלי להרגיש כמו ספאם)
+# פוסטים לקהילות ולשיתופי פעולה
 
-> **טיפ חשוב לפני פרסום:** ברוב הקהילות (במיוחד Reddit ו-Discord) אסור לפרסם "קנו ממני", אבל מותר ואהוב מאוד לשתף **משאב חינמי שימושי** (ה-Free Kit) ולבקש פידבק כיוצר עצמאי.
+לפני כל פרסום לקרוא את כללי הקבוצה. לפרסם פעם אחת בכל קבוצה, ורק היכן שמותר לשתף משאבים.
 
----
+## 1. קבוצות סטרימרים בישראל
 
-## 1. קבוצות סטרימרים ויוצרים בישראל (פייסבוק / טלגרם / דיסקורד) — עברית
+> שלום לכולם, הכנו ערכת עיצוב חינמית ללייב אנכי (1080×1920), עם מסך פתיחה בעברית ובאנגלית.
+>
+> יש בה מסך פתיחה זז, מסגרת שקופה לשידור, התראת עוקב חדש ו־3 מדבקות. מותר להשתמש בה גם בשידורים שמכניסים כסף.
+>
+> להורדה: https://payhip.com/b/6PhNH?utm_source=community_il&utm_medium=post&utm_campaign=free_kit
+>
+> נשמח לשמוע איך זה עבד אצלכם, ואיזה סגנון חסר לכם בעברית.
+>
+> (גילוי נאות: אנחנו גם מוכרים ערכות מלאות, הערכה הזאת חינמית.)
 
-**כותרת / פתיח:**
-היי חברים, הכנתי ערכת אוברליי מונפשת חינמית ללייבים אנכיים (TikTok LIVE / OBS) **בעברית מלאה** — אשמח לפידבק 🙌
+## 2. Reddit and Discord, where sharing free resources is allowed
 
-**גוף הפוסט:**
-שמתי לב שכמעט כל ערכות העיצוב לסטרימרים בעולם הן רק לרוחב (16:9) ורק באנגלית, ומי שמשדר אנכי (9:16) בעברית ב-TikTok LIVE Studio או OBS נתקע בלי מסכים והתראות מסודרות.
+**Title:** `Free vertical overlay kit (1080×1920) for OBS, feedback welcome`
 
-בנינו סטודיו קטן בשם **Loop & Frame** והעליתי עכשיו **ערכת פתיחה חינמית לגמרי (₪0)** שכוללת:
-- מסך המתנה מונפש ("מתחילים בעוד רגע") בפורמט 1080×1920
-- מסגרת נקייה למצלמה שלא מסתירה את הצ'אט
-- 3 התראות עם סאונד (גם בעברית וגם באנגלית)
+> We made a free starter kit for vertical live streams: a moving Starting Soon screen in English and Hebrew, a transparent live frame, a new follower alert (WebM and PNG) and 3 stickers.
+>
+> It works in software that accepts MP4, WebM or PNG. We tested it in OBS Studio.
+>
+> https://payhip.com/b/6PhNH?utm_source=reddit&utm_medium=post&utm_campaign=free_kit
+>
+> We also sell full kits, but this one is free and you can use it on monetised streams. The pictures were made with AI tools and then adjusted by us. Which theme would you like to see next?
 
-אפשר להוריד כאן בחינם:
-`https://payhip.com/b/6PhNH?utm_source=community_il&utm_medium=post&utm_campaign=free_kit_feedback`
+## 3. בעלי עסקים שמוכרים בלייב
 
-אם מישהו מנסה אותה על TikTok LIVE Studio או OBS — אשמח ממש לשמוע אם משהו דורש שיפור או איזה סגנון הכי חסר לכם בעברית!
+> מוכרים בשידור חי? מסך פתיחה ומסגרת מסודרת נותנים לשידור מראה של חנות.
+>
+> יש ערכה חינמית לניסיון, בעברית: https://payhip.com/b/6PhNH?utm_source=biz_il&utm_medium=post&utm_campaign=free_kit
+>
+> ויש גם עולמות לחנויות, למשל חנות פרחים (https://payhip.com/b/d6PeA) וחנות תכשיטים (https://payhip.com/b/6Is7o).
 
----
+## 4. הודעה אישית ליוצר אחד
 
-## 2. Reddit (`r/TikTokLIVE`, `r/streaming`, `r/obs` — בדוק חוקי Self-Promo של כל Subreddit) — אנגלית
+לשלוח רק למי שבאמת ראינו את השידור שלו, אחד אחד, ולכתוב בסוגריים משהו אמיתי מהשידור. לא לשלוח אותה הודעה לרשימה.
 
-**Title:**
-`I made a free 9:16 vertical animated stream overlay kit (OBS & TikTok LIVE Studio) — would love feedback from vertical streamers`
+> שלום [שם], ראיתי את השידור שלך על [הנושא]. אני מ־Loop & Frame, ואנחנו מכינים מסכים זזים ללייב אנכי בעברית ובאנגלית. אשמח לתת לך ערכה אחת במתנה, לפי בחירתך. אין צורך בתמורה, ואם זה לא מתאים, הכול בסדר.
 
-**Body:**
-Most stream overlay packs are still designed for 16:9 Twitch layouts, so when you go live vertically on TikTok LIVE or YouTube Shorts, framing the webcam around the chat UI can be awkward.
-
-We put together a **free vertical starter kit (1080×1920)** through our indie studio (Loop & Frame) so anyone can test a clean, cozy, family-friendly animated layout:
-- Animated "Starting Soon" vertical loop
-- Clean transparent webcam frame built for mobile chat safe zones
-- 3 matching alerts with sound (includes both English and Hebrew text variants)
-
-No watermark, $0 download here:
-`https://payhip.com/b/6PhNH?utm_source=reddit&utm_medium=post&utm_campaign=free_kit_feedback`
-
-Happy to answer setup questions for TikTok LIVE Studio / OBS, and I'd genuinely appreciate feedback on what vertical themes (cozy, gaming, live shopping, study) you'd want to see next!
-
----
-
-## 3. קבוצות בעלי עסקים ולייב-שופינג בישראל — עברית
-
-**גוף הפוסט:**
-לכל מי שמוכר בלייבים בטיקטוק (תכשיטים, פרחים, יצירה, חנויות אונליין) — טיפ קטן שמקפיץ את הרושם הראשוני:
-ה-2 שניות הראשונות כשצופה נכנס ללייב הן מה שקובע אם הוא נשאר. במקום לעלות ישר למצלמה חשופה, אפשר לשים מסך פתיחה מונפש + מסגרת נקייה ב-TikTok LIVE Studio.
-
-הכנו ערכת התנסות חינמית בעברית (1080×1920) + קולקציה מיוחדת לחנויות ויוצרים (`Flower Shop`, `Jewel Showroom`):
-- לערכה החינמית: `https://payhip.com/b/6PhNH?utm_source=biz_il&utm_medium=post&utm_campaign=free_kit`
-- לקולקציית חנויות ויוצרים: `https://payhip.com/LoopFrame/collection/shops-creators?utm_source=biz_il&utm_medium=post&utm_campaign=shops`
-
----
-
-## 4. הודעת פנייה קצרה לשיתופי פעולה עם מיקרו-סטרימרים (DM באינסטגרם/טיקטוק)
-
-**עברית:**
-> היי [שם]! ראיתי את הלייב שלך בטיקטוק — אהבתי מאוד את האווירה 🔥
-> אני מהסטודיו **Loop & Frame**, אנחנו מעצבים ערכות מונפשות ללייב אנכי (9:16) בעברית.
-> בא לך שאשלח לך בחינם ערכה מלאה (שווה \$10–\$13) לבחירתך שתנסה בלייב הבא? בלי התחייבות — רק אם תאהב, נשמח לתיוג קטן 🙂
-
-**אנגלית:**
-> Hey [Name]! Caught your vertical live — really love the vibe you're building.
-> I run a small studio called **Loop & Frame** making cozy 9:16 animated overlay kits for TikTok LIVE & OBS.
-> Would you like a free full kit of your choice ($9.90–$12.90 value) to try on stream? No strings attached — just let me know which theme fits your channel!
+> Hello [name], I watched your stream about [topic]. I am from Loop & Frame, and we make moving screens for vertical lives. I would like to give you one kit of your choice as a gift. Nothing is needed in return, and it is fine if it is not for you.

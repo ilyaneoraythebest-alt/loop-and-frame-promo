@@ -1,80 +1,86 @@
 #!/usr/bin/env python3
-"""
-Loop & Frame — Hands-Free Weekly Promo Autopilot
+"""Sends the next post of marketing/social_calendar_30days.csv to a webhook.
 
-Reads marketing/social_calendar_30days.csv, selects the next post based on the
-day of the month (1..30), writes a structured JSON payload to automation/last_dispatch.json,
-and optionally POSTs it to any webhook (Make.com, Zapier, n8n, Buffer, or Telegram bot)
-when PROMO_WEBHOOK_URL is set.
-"""
+The calendar is a queue: every run day (Sunday, Tuesday, Thursday) takes the next post, so all
+30 posts go out in order, over about ten weeks. Days off are skipped and nothing is lost.
 
+    python3 automation/weekly_promo_autopilot.py              # today's post
+    python3 automation/weekly_promo_autopilot.py --post 7     # a chosen post
+    python3 automation/weekly_promo_autopilot.py --plan       # the full plan with dates
+
+Environment: PROMO_WEBHOOK_URL (secret; without it nothing is sent), PROMO_START_DATE (YYYY-MM-DD).
+"""
+import argparse
 import csv
 import datetime as dt
 import json
 import os
-import sys
 import urllib.request
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
-CALENDAR_CSV = BASE_DIR.parent / "marketing" / "social_calendar_30days.csv"
-LAST_DISPATCH = BASE_DIR / "last_dispatch.json"
+ROOT = Path(__file__).resolve().parent.parent
+RAW = os.environ.get("PROMO_ASSET_BASE", "https://raw.githubusercontent.com/ilyaneoraythebest-alt/loop-and-frame-promo/main/marketing")
+RUN_DAYS = {6, 1, 3}  # Sunday, Tuesday, Thursday
+DAYS_OFF = {"2027-04-22", "2027-04-27", "2027-06-10", "2027-10-03", "2027-10-10",
+            "2028-04-11", "2028-04-16", "2028-05-30", "2028-09-21", "2028-10-05", "2028-10-12"}
 
 
-def load_calendar() -> list[dict]:
-    with CALENDAR_CSV.open("r", encoding="utf-8", newline="") as f:
+def rows():
+    with (ROOT / "marketing" / "social_calendar_30days.csv").open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
 
-def select_post(rows: list[dict], day_override: int | None = None) -> dict:
-    day_num = day_override or ((dt.datetime.now(dt.timezone.utc).day - 1) % len(rows)) + 1
-    for row in rows:
-        if int(row["day"]) == day_num:
-            return row
-    return rows[0]
+def is_run_day(d):
+    return d.weekday() in RUN_DAYS and d.isoformat() not in DAYS_OFF
 
 
-def dispatch_webhook(webhook_url: str, payload: dict) -> int:
-    data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    req = urllib.request.Request(
-        webhook_url,
-        data=data,
-        headers={"Content-Type": "application/json; charset=utf-8"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return resp.status
+def plan(start, n):
+    out, d = [], start
+    while len(out) < n:
+        if is_run_day(d):
+            out.append(d)
+        d += dt.timedelta(days=1)
+    return out
 
 
-def main() -> int:
-    rows = load_calendar()
-    day_arg = int(sys.argv[1]) if len(sys.argv) > 1 else None
-    post = select_post(rows, day_arg)
+def payload(p):
+    url = f"{RAW}/{p['asset_file']}"
+    return {"brand": "Loop & Frame", "post": int(p["day"]), "platform": p["platform"], "language": p["language"], "kit": p["kit"],
+            "hook": p["hook"], "caption": p["caption"], "hashtags": p["hashtags"], "utm_url": p["utm_url"],
+            "asset_url": url, "asset_type": "video" if url.endswith(".mp4") else "image",
+            "full_text": f"{p['hook']}\n\n{p['caption']}\n\n{p['utm_url']}\n\n{p['hashtags']}"}
 
-    payload = {
-        "brand": "Loop & Frame",
-        "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "day": int(post["day"]),
-        "platform": post["platform"],
-        "language": post["language"],
-        "kit": post["kit"],
-        "hook": post["hook"],
-        "caption": post["caption"],
-        "hashtags": post["hashtags"].strip(),
-        "full_text": f"{post['hook']}\n\n{post['caption']}\n\n{post['utm_url']}\n\n{post['hashtags'].strip()}",
-        "asset_file": f"marketing/{post['asset_file']}",
-        "utm_url": post["utm_url"],
-    }
 
-    LAST_DISPATCH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Prepared Day {payload['day']} ({payload['platform']} / {payload['language']}): {payload['kit']}")
-
-    webhook_url = os.environ.get("PROMO_WEBHOOK_URL", "").strip()
-    if webhook_url:
-        status = dispatch_webhook(webhook_url, payload)
-        print(f"Dispatched to webhook (HTTP {status}).")
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument("--post", type=int)
+    a.add_argument("--plan", action="store_true")
+    a = a.parse_args()
+    posts = rows()
+    days = plan(dt.date.fromisoformat(os.environ.get("PROMO_START_DATE") or "2027-01-03"), len(posts))
+    if a.plan:
+        for d, p in zip(days, posts):
+            print(d, p["day"].rjust(2), p["platform"].ljust(14), p["language"], p["hook"])
+        return 0
+    today = dt.datetime.now(dt.timezone.utc).date()
+    if a.post:
+        if not 1 <= a.post <= len(posts):
+            raise SystemExit(f"--post must be between 1 and {len(posts)}")
+        p = posts[a.post - 1]
+    elif today in days:
+        p = posts[days.index(today)]
     else:
-        print(f"Dry run complete (set PROMO_WEBHOOK_URL to auto-post). Saved payload to {LAST_DISPATCH}")
+        print("No post is planned for", today)
+        return 0
+    data = payload(p)
+    print(json.dumps(data, ensure_ascii=False, indent=2))
+    hook = os.environ.get("PROMO_WEBHOOK_URL", "").strip()
+    if not hook:
+        print("Dry run: PROMO_WEBHOOK_URL is not set, nothing was sent.")
+        return 0
+    req = urllib.request.Request(hook, data=json.dumps(data, ensure_ascii=False).encode(), headers={"Content-Type": "application/json; charset=utf-8"}, method="POST")
+    with urllib.request.urlopen(req, timeout=20) as r:
+        print("Sent, HTTP", r.status)
     return 0
 
 

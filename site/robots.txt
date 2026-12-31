@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace YOUR_DOMAIN_HERE once published to your custom domain or Cloud Run URL
-Sitemap: https://YOUR_DOMAIN_HERE/sitemap.xml
+Sitemap: https://ilyaneoraythebest-alt.github.io/loop-and-frame-promo/sitemap.xml
